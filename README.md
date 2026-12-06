@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7664DA&center=true&vCenter=true&width=640&height=50&lines=Hi+%F0%9F%91%8B%2C+I'm+Mahdi;Self-taught+developer+since+2018;I+build+modern%2C+animated+websites;Open+to+exciting+collaborations+%F0%9F%9A%80" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1600&color=9A7CEE&center=true&vCenter=true&width=640&height=50&lines=Web+experiences+with+purposeful+motion;Internal+tools+for+everyday+workflows;Open+to+freelance+and+open+source" alt="Web experiences with purposeful motion · Internal tools · Open to freelance and open source" />
 </div>
 
 <p align="center">
@@ -35,18 +35,13 @@ I'm a self-taught developer building modern web experiences with purposeful moti
 <img src="https://skillicons.dev/icons?i=linux,nginx,docker,git" alt="Linux, Nginx, Docker, and Git" />
 <img src="https://img.shields.io/badge/MikroTik-RouterOS-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik RouterOS" />
 
-## GitHub activity
+## Selected projects
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mahdinosrati&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-    <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=mahdinosrati&show_icons=true&hide_border=true&count_private=true" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mahdinosrati&layout=compact&theme=tokyonight&hide_border=true" />
-    <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahdinosrati&layout=compact&hide_border=true" />
-  </picture>
-</div>
+- **[BamdadDesk Control](https://github.com/mahdinosrati/BamdadDesk-Control)** — Self-hosted management panel with a bilingual English/Persian UI and an interactive Docker installer.
+- **[CS50 Python](https://github.com/mahdinosrati/CS50-Python)** — Exercises from Harvard’s introduction to programming with Python.
+- **[CS50 Python AI](https://github.com/mahdinosrati/CS50-Python-AI)** — Problem sets from Harvard’s introduction to artificial intelligence with Python.
+
+## GitHub activity
 
 <div align="center">
   <picture>
@@ -55,14 +50,7 @@ I'm a self-taught developer building modern web experiences with purposeful moti
   </picture>
 </div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=mahdinosrati&theme=tokyo-night&hide_border=true&area=true" />
-    <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=mahdinosrati&theme=minimal&hide_border=true&area=true" />
-  </picture>
-</div>
-
-[Browse my public repositories →](https://github.com/mahdinosrati?tab=repositories)
+[View contribution history on GitHub →](https://github.com/mahdinosrati#contribution-activity)
 
 ## Let’s work together
 
@@ -76,5 +64,5 @@ Have a front-end project or an open-source idea? [Send me a note](mailto:mahdino
 </p>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0e75b6&height=120&section=footer&animation=twinkling" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:21163c,50:483879,100:157187&height=60&section=footer&animation=twinkling" alt="" />
 </div>
