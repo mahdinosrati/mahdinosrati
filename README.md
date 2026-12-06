@@ -50,7 +50,7 @@ I'm a self-taught developer building modern web experiences with purposeful moti
   </picture>
 </div>
 
-[View contribution history on GitHub →](https://github.com/mahdinosrati#contribution-activity)
+See the contribution calendar below the pinned repositories for the full activity history.
 
 ## Let’s work together
 
