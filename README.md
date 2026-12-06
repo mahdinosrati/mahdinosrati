@@ -35,6 +35,8 @@ I'm a self-taught developer building modern web experiences with purposeful moti
 <img src="https://skillicons.dev/icons?i=linux,nginx,docker,git" alt="Linux, Nginx, Docker, and Git" />
 <img src="https://img.shields.io/badge/MikroTik-RouterOS-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik RouterOS" />
 
+**Networking & systems skills** · CCNA · MTCA · MTCRE · MSCA · MSCE
+
 ## Selected projects
 
 - **[BamdadDesk Control](https://github.com/mahdinosrati/BamdadDesk-Control)** — Self-hosted management panel with a bilingual English/Persian UI and an interactive Docker installer.
@@ -50,7 +52,7 @@ I'm a self-taught developer building modern web experiences with purposeful moti
   </picture>
 </div>
 
-See the contribution calendar below the pinned repositories for the full activity history.
+[View contribution history on GitHub →](https://github.com/mahdinosrati#js-contribution-activity-description)
 
 ## Let’s work together
 
