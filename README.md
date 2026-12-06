@@ -24,18 +24,26 @@ I'm a self-taught developer building modern web experiences with purposeful moti
 
 ### Front end & design
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,tailwind,bootstrap,figma&perline=9" alt="HTML, CSS, JavaScript, TypeScript, React, Vue, Tailwind CSS, Bootstrap, and Figma" />
+<img src="./tech-frontend.svg" alt="HTML, CSS, JavaScript, TypeScript, React, Vue, Tailwind CSS, Bootstrap, and Figma" />
 
 ### Backend & data
 
-<img src="https://skillicons.dev/icons?i=nodejs,python,django,php,mysql" alt="Node.js, Python, Django, PHP, and MySQL" />
+<img src="./tech-backend.svg" alt="Node.js, Python, Django, PHP, and MySQL" />
 
 ### Infrastructure & tooling
 
-<img src="https://skillicons.dev/icons?i=linux,nginx,docker,git" alt="Linux, Nginx, Docker, and Git" />
+<img src="./tech-infrastructure.svg" alt="Linux, Nginx, Docker, and Git" />
 <img src="https://img.shields.io/badge/MikroTik-RouterOS-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik RouterOS" />
 
-**Networking & systems skills** · CCNA · MTCA · MTCRE · MSCA · MSCE
+**Networking & systems skills**
+
+<p>
+  <img src="https://img.shields.io/badge/CCNA-157187?style=for-the-badge" alt="CCNA" />
+  <img src="https://img.shields.io/badge/MTCNA-27588F?style=for-the-badge" alt="MTCNA" />
+  <img src="https://img.shields.io/badge/MTCRE-414C97?style=for-the-badge" alt="MTCRE" />
+  <img src="https://img.shields.io/badge/MCSA-55428C?style=for-the-badge" alt="MCSA" />
+  <img src="https://img.shields.io/badge/MCSE-673C97?style=for-the-badge" alt="MCSE" />
+</p>
 
 ## Selected projects
 
@@ -68,3 +76,4 @@ Have a front-end project or an open-source idea? [Send me a note](mailto:mahdino
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:21163c,50:483879,100:157187&height=60&section=footer&animation=twinkling" alt="" />
 </div>
+
